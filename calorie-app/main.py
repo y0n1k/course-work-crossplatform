@@ -5,11 +5,10 @@ from db.user_repo import load_user_settings, save_user_settings
 
 
 def main():
-    # Ініціалізуємо базу (створюємо таблиці, якщо їх немає)
+    
     init_database()
     ensure_sample_data()
 
-    # Запускаємо GUI
     app = MainWindow()
     app.run()
 
